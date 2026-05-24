@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>X10 MUD Terminal</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="terminal">
+  <div id="topbar">
+    <span class="title">X10 MUD</span>
+    <span id="status">未连接</span>
+    <button id="soundBtn" title="开关音效" type="button">🔊</button>
+  </div>
+  <div id="output" aria-live="polite"></div>
+  <form id="prompt" autocomplete="off">
+    <span id="ps1">&gt;</span>
+    <input id="cmd" type="text" placeholder="输入指令，例如：往南走 / 攻击 史莱姆 / 说 大家好" autofocus />
+  </form>
+</div>
+<script src="sound.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
